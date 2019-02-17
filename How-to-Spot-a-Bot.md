@@ -1,0 +1,17 @@
+# How to Spot a Bot
+
+## [How to Identify Twitter Bots Easily | Beebom](https://beebom.com/how-to-identify-twitter-bots/)
+## [A Quick Guide to Identify Twitterbots Using AI](https://hackernoon.com/a-quick-guide-to-identify-twitterbots-using-ai-c3dc3a7b817f?gi=7a2b7a657dac) (December 16, 2017)
+## [How to spot a bot and what to do about it](https://mashable.com/2018/02/20/how-to-spot-a-bot/)
+## [#BotSpot: Twelve Ways to Spot a Bot](https://mashable.com/2018/02/20/how-to-spot-a-bot/) (August 28, 2017)
+## [#TrollTracker: How To Spot Russian Trolls](https://medium.com/dfrlab/trolltracker-how-to-spot-russian-trolls-2f6d3d287eaa) (March 29, 2018)
+## [Using AI to combat the menace of “Fake Accounts” on Social Media](https://blog.karna.ai/using-ai-to-combat-the-menace-of-fake-accounts-on-social-media-8af96bc71842/) (May 13, 2017)
+## [Bots and You - Mar 6, 2017 | Publisher: cuttotheleft | Category: Technology](https://www.edocr.com/v/qqeydwnq/cuttotheleftilltaketheleader/Bots-and-You)
+## [How Russian Twitter Bots Pumped Out Fake News During The 2016 Election : All Tech Considered : NPR](https://www.npr.org/sections/alltechconsidered/2017/04/03/522503844/how-russian-twitter-bots-pumped-out-fake-news-during-the-2016-election)
+## [The art of the troll: New tool reveals egg users’—and Trump’s—posting patterns | Ars Technica](https://arstechnica.com/information-technology/2017/02/dont-tweet-new-tool-gives-insight-into-whos-behind-twitter-eggs-and-trolls/) 
+## [Spot a Bot: Identifying Automation and Disinformation on Social Media](https://medium.com/data-for-democracy/spot-a-bot-identifying-automation-and-disinformation-on-social-media-2966ad93a203) 
+## [10 ways to get started fighting internet propaganda](https://pushpullfork.com/getting-started-fighting-internet-propaganda/)
+## [How to Spot a Russian Bot – Mother Jones](https://www.motherjones.com/media/2018/08/how-to-identify-russian-bots-twitter/) (AUG. 1, 2018) 
+## [Russia is gearing up to misinform the U.S. public about Syria. Here’s our cheat sheet to identify Twitter trolls. - The Washington Post](https://www.washingtonpost.com/news/monkey-cage/wp/2018/09/17/russia-is-gearing-up-to-misinform-the-u-s-public-about-syria-heres-our-cheat-sheet-to-identify-twitter-trolls/) (September 17, 2018)
+## [Twitter now lets you report accounts that you suspect are bots - The Verge](https://www.theverge.com/2018/10/31/18048838/twitter-report-fake-accounts-spam-bot-crackdown) (October 31, 2018)
+## [The Complete Guide to Understanding and Dealing With Online Trolls](https://betterhumans.coach.me/the-complete-guide-to-understanding-and-dealing-with-online-trolls-4a606ae25c2c?gi=9e9c24189570) (January 16, 2018) 
