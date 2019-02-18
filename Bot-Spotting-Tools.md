@@ -17,3 +17,7 @@
 * [Hoaxy® by OSoMe](https://hoaxy.iuni.iu.edu/) (web-base; visualize the spread of claims and fact checking, trending hashtags, popular topics, fact-checks)
 
 * [Bot Sentinel Dashboard](https://botsentinel.com/) (web-based; not overly accurate)
+
+* [Bots and Trolls – Brit or Bot?](https://britorbot.org/bots-and-trolls/)
+
+* [{TweetBotOrNot}](https://mikewk.shinyapps.io/botornot/)
